@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigasi Antar Fakultas - UNIMA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <i class="fas fa-university"></i>
+                <span>UNIMA Navigate</span>
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="active"><i class="fas fa-home"></i> Beranda</a></li>
+            <li><a href="tentang.html"><i class="fas fa-users"></i> Tentang</a></li>
+        </ul>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Selamat Datang di UNIMA!</h1>
+            <p class="hero-subtitle">Navigasi Antar Fakultas Universitas Negeri Manado</p>
+            <a href="#lokasi" class="cta-button">Jelajahi Lokasi</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </header>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Fitur Navigasi</h2>
+            <div class="feature-grid">
+                <div class="feature-card center-card">
+                    <i class="fas fa-route"></i>
+                    <h3>Panduan Rute</h3>
+                    <p>Dapatkan panduan rute tercepat menuju lokasi tujuan</p>
+                    <a href="panduan-rute.html" class="cta-button" style="margin-top:1rem;display:inline-block;">
+                        Panduan Rute
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lokasi-kami" id="lokasi">
+        <div class="container">
+            <h2 class="section-title">Lokasi Kampus UNIMA</h2>
+            <p class="section-subtitle">Universitas Negeri Manado, Tondano, Sulawesi Utara</p>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.6523456789!2d124.8806581!3d1.2665654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3287151827c01375%3A0x5543146a99cb0f2d!2sUniversitas%20Negeri%20Manado!5e0!3m2!1sen!2sid!4v1234567890"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 UNIMA Navigate - Kelompok 17. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
